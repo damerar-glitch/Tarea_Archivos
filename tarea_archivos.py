@@ -14,9 +14,9 @@ def escribir_archivo():
     try:
         # Escribir al menos tres líneas de notas personales usando write()
         archivo.write("Mis notas personales:\n")  # \n indica salto de línea :cite[6]
-        archivo.write("1. Recordar estudiar para el examen de matemáticas el viernes.\n")
+        archivo.write("1. Recordar estudiar para el examen de matematicas el viernes.\n")
         archivo.write("2. Comprar los materiales para el proyecto de ciencias.\n")
-        archivo.write("3. Llamar al médico para programar una cita.\n")
+        archivo.write("3. Llamar al medico para programar una cita.\n")
 
         print("Archivo 'my_notes.txt' creado exitosamente.")
 
